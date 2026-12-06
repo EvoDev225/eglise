@@ -1,0 +1,107 @@
+{
+  "url": "http://localhost:4394",
+  "demo": "Site de démonstration · paroisse fictive",
+  "laptop": {
+    "out": "../videos/tiktok-site10-eglise-ordi.mp4",
+    "duration": 60,
+    "timing": {
+      "hookEnd": 5.0,
+      "scrollEnd": 51.5,
+      "offer": 52.1,
+      "cta": 56.0
+    },
+    "hook": [
+      "Tu crois qu'une paroisse",
+      "peut avoir un site pareil ?"
+    ],
+    "thumb": {
+      "out": "../videos/miniature-site10-eglise-ordi.png",
+      "at": 5.5,
+      "lines": [
+        "Ton site",
+        "de paroisse"
+      ]
+    },
+    "offer": {
+      "kicker": "L'offre",
+      "big": [
+        "Prêt en",
+        "5 jours"
+      ],
+      "points": [
+        "Version ordinateur + téléphone",
+        "Dons et intentions en 1 message",
+        "Tes horaires, tes photos, ton nom"
+      ],
+      "note": "Infos en commentaire"
+    },
+    "cta": {
+      "big": [
+        "Écris",
+        "« SITE »"
+      ],
+      "sub": "en commentaire",
+      "pill": "Je te réponds en privé",
+      "icon": "comment"
+    },
+    "slides": [
+      {
+        "out": "../captures/tiktok/ordi-01-accueil.png",
+        "at": 5.5,
+        "lines": [
+          "Ton site",
+          "de paroisse"
+        ]
+      },
+      {
+        "out": "../captures/tiktok/ordi-02-horaires.png",
+        "at": 9.6,
+        "lines": [
+          "Les messes",
+          "du jour",
+          "en avant"
+        ]
+      },
+      {
+        "out": "../captures/tiktok/ordi-03-communaute.png",
+        "at": 14.8,
+        "lines": [
+          "Ta communauté",
+          "en images"
+        ]
+      },
+      {
+        "out": "../captures/tiktok/ordi-04-agenda.png",
+        "at": 22.2,
+        "lines": [
+          "Ton agenda",
+          "d'événements"
+        ]
+      },
+      {
+        "out": "../captures/tiktok/ordi-05-dons.png",
+        "at": 29.6,
+        "lines": [
+          "Dons",
+          "et intentions",
+          "en 1 message"
+        ]
+      },
+      {
+        "out": "../captures/tiktok/ordi-06-sacrements.png",
+        "at": 40.2,
+        "lines": [
+          "Les sacrements",
+          "pas à pas"
+        ]
+      },
+      {
+        "out": "../captures/tiktok/ordi-07-contact.png",
+        "at": 58.5,
+        "lines": [
+          " "
+        ]
+      }
+    ]
+  }
+}
